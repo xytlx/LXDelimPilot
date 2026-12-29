@@ -1,5 +1,8 @@
 # LXDelimPilot · CSV 分列预检与转换
 
+**0.1.1**  在离线网页按 **Alt + /**，输入按钮或输入框名称，按回车即可定位。不会自动执行操作。按 Esc 返回。 支持系统的减少动画设置。
+
+
 [下载独立程序](https://github.com/xytlx/LXDelimPilot/releases/latest/download/LXDelimPilot.html) · [English](README.md)
 
 **下载 LXDelimPilot.html，双击在桌面浏览器中打开**。无需安装或联网，右上角可切换简体中文。首次打开或偏好无效时默认英文。只在本机保存手动选择的语言，存储不可用时当次切换仍有效。

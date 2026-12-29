@@ -5,7 +5,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'; object-src 'none'; connect-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LXDelimPilot</title>
-<!-- LXDelimPilot 0.1.0
+<!-- LXDelimPilot 0.1.1
 MIT License
 
 Copyright (c) 2026 xytlx
@@ -158,7 +158,7 @@ const Pilot=(()=>{
 })()
 </script>
 <style>
-:root{--pine:#073e35;--dark:#05312b;--deep:#0b5245;--jade:#087359;--mint:#e7f5ec;--yellow:#ffdd55;--paper:#f4f6f2;--ink:#163832;--muted:#526a64;--line:#d5dfd9;--gold:#865200;--honey:#fff2c9;--red:#9b3626;--rose:#ffebe4;--shadow:0 2px 3px #00000007,0 6px 14px #00000005;--pad:clamp(21px,2.7vw,52px);--rail:clamp(265px,22vw,355px);font-family:"Segoe UI Variable Text","Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif;font-size:14px;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1.48;scrollbar-color:#86a39a transparent;accent-color:var(--jade)}
+:root{--pine:#073e35;--dark:#05312b;--deep:#0b5245;--jade:#087359;--mint:#e7f5ec;--yellow:#95edf5;--paper:#f4f6f7;--ink:#163832;--muted:#526a64;--line:#d5dfd9;--gold:#1453d3;--honey:#d8f8fb;--red:#7430c3;--rose:#f4ecfd;--shadow:0 2px 3px #00000007,0 6px 14px #00000005;--pad:clamp(21px,2.7vw,52px);--rail:clamp(265px,22vw,355px);font-family:"Segoe UI Variable Text","Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif;font-size:14px;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1.48;scrollbar-color:#86a39a transparent;accent-color:var(--jade)}
 *{box-sizing:border-box}
 body,h1,h2,p,ul{margin:0}
 body{background:var(--paper)}
@@ -191,11 +191,11 @@ aside{color:white;background:var(--pine);display:flex;flex-direction:column;posi
 #drop{margin:5px 19px 24px;flex:none;text-align:center;padding:12px 15px 18px;position:relative;background:#ffffff08;border:1px dashed #84afa1;border-radius:13px}
 .art{width:100%;height:94px;display:block;margin:auto}
 #drop p{color:#d2e8df;font-size:13px;margin:9px 0 0}
-.yellow{color:#15352b;background:var(--yellow);border:1px solid #ffe187;box-shadow:inset 0 1px 0 #fff5,0 2px 3px #00000026;min-height:42px;font-size:15px;font-weight:680}
-.yellow:hover:enabled{background:#ffe87d;box-shadow:0 3px 10px #00000029}
+.yellow{color:#15352b;background:var(--yellow);border:1px solid #a4f0f7;box-shadow:inset 0 1px 0 #fff5,0 2px 3px #00000026;min-height:42px;font-size:15px;font-weight:680}
+.yellow:hover:enabled{background:#b5f3f8;box-shadow:0 3px 10px #00000029}
 #add{width:100%}
 aside button:hover:enabled,.bar button:not(.yellow):hover:enabled{background-color:#ffffff16}
-aside .yellow:hover:enabled{background:#ffe87d}
+aside .yellow:hover:enabled{background:#b5f3f8}
 .queueTitle{padding:0 20px 9px 24px}
 .queueTitle h2{font-size:16px}
 .count{color:#d6f5e8;font-size:13px;padding:1px 7px;border-radius:5px;background:#ffffff16}
@@ -209,7 +209,7 @@ aside .yellow:hover:enabled{background:#ffe87d}
 .file bdi{white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
 .file small{display:flex;align-items:center;gap:5px;color:#bfdfd3;font-weight:400;font-size:12px}
 .file small svg{width:15px;height:15px;color:#89e3b6}
-.file small.warn,.warn svg{color:#ffe489!important}
+.file small.warn,.warn svg{color:#adf1f7!important}
 .doc{width:29px;height:35px;color:#a9d5c6}
 .active .doc{color:var(--yellow)}
 .remove{padding:5px;min-height:32px;min-width:32px;color:#b2cfc6}
@@ -231,7 +231,7 @@ header strong{font-size:16px;font-weight:650}
 .identity>div{flex:1}
 .identity h1{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 #fullName{padding:0 4px;min-height:24px;font-size:13px;color:var(--jade);text-decoration:underline;text-underline-offset:3px}
-.riskMark{display:inline-flex;align-items:center;gap:3px;color:#ffe583;font-size:12px}
+.riskMark{display:inline-flex;align-items:center;gap:3px;color:#aff1f8;font-size:12px}
 .riskMark svg{width:14px;height:14px}
 .file>.text{flex:1}
 .file small{flex-wrap:wrap}
@@ -241,7 +241,7 @@ header strong{font-size:16px;font-weight:650}
 .identity select{color:var(--ink);min-width:164px;font-size:14px}
 #meta{font-size:13px;color:var(--muted);gap:11px}
 #meta i{height:11px;border-left:1px solid #b3c2bd}
-.sample{color:#705000;background:#ffefac;border-radius:4px;padding:1px 7px;font-weight:600;font-size:12px}
+.sample{color:#095f66;background:#cdf6fa;border-radius:4px;padding:1px 7px;font-weight:600;font-size:12px}
 #reset{font-size:13px;min-height:30px;padding:4px;color:var(--deep)}
 #reset svg{width:16px}
 #compare{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin-top:9px}
@@ -259,8 +259,8 @@ header strong{font-size:16px;font-weight:650}
 .mini span{display:block;min-width:0;flex:1;white-space:pre;text-overflow:ellipsis;overflow:hidden;border-top:3px solid #cbd8d2;color:var(--muted);padding-top:7px}
 .choice[aria-pressed=true] .mini span{color:var(--deep);border-color:#369579}
 .broken small{color:var(--red)}
-.broken .mini span{border-color:#e6b8a9}
-#problem,#notice,.explain{display:flex;align-items:center;gap:10px;font-size:14px;padding:12px 16px;background:var(--honey);color:#744500;border-radius:8px;overflow-wrap:anywhere}
+.broken .mini span{border-color:#d0b8eb}
+#problem,#notice,.explain{display:flex;align-items:center;gap:10px;font-size:14px;padding:12px 16px;background:var(--honey);color:#1148b5;border-radius:8px;overflow-wrap:anywhere}
 #problem{margin-top:12px}
 #problem.error,.danger{color:var(--red);background:var(--rose)}
 #notice{margin:12px var(--pad) 0;justify-content:space-between}
@@ -270,7 +270,7 @@ header strong{font-size:16px;font-weight:650}
 #risk{gap:7px}
 .chip{min-height:29px;font-size:12px;border-radius:6px;color:var(--gold);background:var(--honey);padding:4px 9px;gap:6px}
 .chip svg{width:15px;height:15px}
-.chip:hover:enabled{background:#ffe285;color:var(--ink)}
+.chip:hover:enabled{background:#a7f0f7;color:var(--ink)}
 .chip.formula{background:var(--rose);color:var(--red)}
 .grid{border:1px solid #cbd8d1;border-radius:11px;overflow:hidden;box-shadow:var(--shadow);background:white;display:flex;flex-direction:column;flex:1}
 #scroll{overflow:auto;height:clamp(216px,calc(100vh - 611px),520px);flex:1 1 auto;min-height:180px;max-height:65vh}
@@ -285,7 +285,7 @@ thead tr>*:first-child{z-index:3}
 tr>*:last-child{border-right:none}
 tbody tr:first-child[data-first] td{font-weight:650;color:var(--pine);background-color:#f7faf7}
 td{cursor:zoom-in;unicode-bidi:isolate}
-td.zero,td.long{background:var(--honey)!important;color:#714618!important}
+td.zero,td.long{background:var(--honey)!important;color:#224b9f!important}
 td.formula,tr.bad td{background:var(--rose)!important;color:var(--red)!important}
 td svg{width:15px;height:15px;margin-right:7px;vertical-align:-2px}
 tr:hover td{background:#f2f9f5}
@@ -332,7 +332,7 @@ input[type=radio]{width:17px;height:17px;flex:none;margin:2px 0}
 <div class="wrap">
   <aside>
     <div class="brand"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-<rect width="64" height="64" rx="15" fill="#ffdd55"/>
+<rect width="64" height="64" rx="15" fill="#95edf5"/>
 <path fill="#063e35" d="M12 13h12v28H12zm17 0h9v28h-9zm14 0h9v15h-9z"/>
 <path fill="#063e35" d="M43 33h9v8c0 8-6 12-13 13v-5q6-2 6-8h-2z"/>
 <path d="M12 48h21" stroke="#063e35" stroke-width="5"/>
@@ -341,15 +341,15 @@ input[type=radio]{width:17px;height:17px;flex:none;margin:2px 0}
       <svg class="art" viewBox="0 0 230 104" fill="none" aria-hidden="true">
         <path stroke="#568779" stroke-dasharray="3 5" d="M0 50h57l20 21h72l22-29h59M8 77h43l14-15m99 6h26l17-17"/>
         <g stroke="#87aa9e"><path d="M32 21h10m-5-5v10m151 49h10m-5-5v10M171 13h6m-3-3v6"/></g>
-        <circle cx="18" cy="71" r="3" fill="#e9db7b"/><circle cx="210" cy="30" r="2.4" fill="#c1e5c6"/>
+        <circle cx="18" cy="71" r="3" fill="#97e6ee"/><circle cx="210" cy="30" r="2.4" fill="#c1e5c6"/>
         <ellipse cx="116" cy="90" rx="62" ry="6" fill="#05342b"/>
         <g transform="rotate(-17 110 82)"><rect x="76" y="14" width="56" height="69" rx="6" fill="#87ceac" stroke="#164c3e" stroke-width="2"/><path stroke="#377c65" stroke-width="3" d="M86 29h33M86 38h29M86 47h23"/></g>
-        <g transform="rotate(15 121 82)"><rect x="98" y="13" width="55" height="72" rx="6" fill="#ffd951" stroke="#164c3e" stroke-width="2"/><path stroke="#8f7219" stroke-width="3" d="M108 25h35M108 35h31M108 45h22"/></g>
-        <path d="M86 12q0-6 6-6h34l19 19v54q0 6-6 6H92q-6 0-6-6Z" fill="#fffdf0" stroke="#134b3d" stroke-width="2"/>
+        <g transform="rotate(15 121 82)"><rect x="98" y="13" width="55" height="72" rx="6" fill="#8bebf4" stroke="#164c3e" stroke-width="2"/><path stroke="#18828b" stroke-width="3" d="M108 25h35M108 35h31M108 45h22"/></g>
+        <path d="M86 12q0-6 6-6h34l19 19v54q0 6-6 6H92q-6 0-6-6Z" fill="#fcfcfe" stroke="#134b3d" stroke-width="2"/>
         <path d="M126 6v14q0 5 5 5h14" fill="#b4dfbe" stroke="#134b3d" stroke-width="1.7"/>
         <path stroke="#448672" stroke-width="2" d="M96 33h39v37H96zM96 43h39M96 52h39M96 61h39M108 33v37m14-37v37"/>
         <path fill="#247059" d="M95 32h41v11H95z"/>
-        <path stroke="#ffc621" stroke-width="4" d="M94 21h21"/>
+        <path stroke="#50e1ef" stroke-width="4" d="M94 21h21"/>
       </svg>
       <input type="file" id="pick" hidden accept=".csv,.tsv,.txt" multiple>
       <button class="yellow" id="add"></button>
@@ -876,7 +876,7 @@ function modal(title,body){
 }
 function help(){
   modal(t('help'),['guide1','guide2','guide3','protected','guide4','bounds'].map(k=>'<p>'+t(k)+'</p>').join('')+
-    '<small>LXDelimPilot 0.1.0 · MIT · © 2026 xytlx</small>')
+    '<small>LXDelimPilot 0.1.1 · MIT · © 2026 xytlx</small>')
 }
 function details(code){
   const i=Math.floor(code/limits.cols),k=code%limits.cols,v=split(selected()).rows[i][k]
@@ -1022,5 +1022,109 @@ document.addEventListener('drop',e=>{
 files=examples()
 render()
 </script>
+<style>
+:where(a,button,input,select,textarea,summary,[tabindex],[contenteditable]):focus-visible{
+ outline:3px solid #2256ca!important;outline-offset:2px!important;box-shadow:0 0 0 3px #fff,0 0 0 6px #fff!important
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::after,*::before{scroll-behavior:auto!important;transition-duration:0s!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
+}
+dialog[data-lx-find][open]{display:block!important;position:fixed!important;inset:0!important;margin:auto!important;width:min(440px,90vw)!important;height:fit-content!important;max-height:88vh!important;box-sizing:border-box!important;padding:22px!important;border:1px solid #aac4ee!important;border-radius:18px!important;background:#fff!important;color:#142849!important;box-shadow:0 18px 68px #09163240!important;text-align:left!important;font:16px/1.5 system-ui,sans-serif!important;overflow:auto!important}
+dialog[data-lx-find]::backdrop{background:#07172b80!important}
+dialog[data-lx-find] strong{font-size:19px;color:#142849!important}
+dialog[data-lx-find] :is(input,button,small,div){position:static!important;max-width:none!important;min-width:0!important;box-sizing:border-box!important;letter-spacing:normal!important;text-transform:none!important;font:15px/1.4 system-ui,sans-serif!important;text-align:left!important;color:#142849!important}
+dialog[data-lx-find] input,dialog[data-lx-find] button{height:auto!important;background:#f1f6fd!important;margin:0!important;padding:8px 12px!important;min-height:36px!important;border-radius:8px!important;border:1px solid transparent!important;white-space:normal!important;overflow-wrap:anywhere!important;cursor:pointer!important}
+dialog[data-lx-find]>button{float:right!important;width:auto!important}
+dialog[data-lx-find] input{display:block!important;width:100%!important;margin:18px 0 10px!important;border-color:#6982ad!important;background:#fff!important;cursor:text!important}
+dialog[data-lx-find] input::placeholder{color:#4a6386!important}
+dialog[data-lx-find] div{display:block!important;max-height:38vh!important;margin:6px -6px!important;padding:6px!important;overflow:auto!important}
+dialog[data-lx-find] button[data-target]{display:block!important;width:100%!important;margin-bottom:6px!important}
+dialog[data-lx-find] button:is(:hover,:focus-visible){background:#173f8a!important;color:#fff!important}
+dialog[data-lx-find] small{display:block!important;font-size:13px!important;color:#455b7c!important}
+@media(forced-colors:active){:focus-visible{outline-color:Highlight!important}}
+</style><script>(function installControlFinder(){
+  const keys = 'button,a[href],input:not([type=hidden]),select,textarea,summary,[contenteditable=true],[tabindex],[role=button]';
+  let dlg;
+  function open(){
+    if(dlg || document.querySelector('dialog[open],[aria-modal="true"]:not([hidden])'))return;
+    const zh = document.documentElement.lang.toLowerCase().startsWith('zh');
+    const previous = document.activeElement;
+    const items=[];
+    for(const el of document.querySelectorAll(keys)){
+      if(el.tabIndex<0 || el.matches(':disabled,[aria-disabled=true]') || el.closest('[hidden],[inert],[aria-hidden=true]') || !el.getClientRects().length || getComputedStyle(el).visibility!=='visible')continue;
+      const label = el.getAttribute('aria-label') || el.labels?.[0]?.textContent || el.title ||
+        el.getAttribute('placeholder') || (el.matches('button,a,summary,[role=button]') ? el.textContent : '') || el.name || el.id;
+      if(!label)continue;
+      const text=label.trim().replace(/\s+/g,' ').slice(0,112);
+      if(text)items.push({el,text});
+    }
+    dlg=document.createElement('dialog');
+    dlg.setAttribute('data-lx-find','');
+    const heading=zh?'查找操作':'Find a control';
+    dlg.setAttribute('aria-label',heading);
+    function child(type,text,parent=dlg){
+      const e=document.createElement(type);
+      if(text)e.textContent=text;
+      parent.append(e);return e;
+    }
+    child('strong',heading);
+    const close=child('button',zh?'关闭':'Close');
+    close.type='button';
+    close.addEventListener('click',dismiss);
+    const input=child('input');
+    input.setAttribute('aria-label',heading);
+    input.autocomplete='off'; input.spellcheck=false;
+    input.placeholder=zh?'输入按钮或输入框名称':'Search buttons and fields';
+    const info=child('small');
+    info.setAttribute('role','status');
+    const list=child('div');
+    const hint=child('small',zh?'回车只移动焦点，Esc 返回。':'Enter moves focus only. Esc returns.');
+    const box=dlg;
+    for(const type of ['click','input','change','keyup'])box.addEventListener(type,e=>e.stopPropagation());
+    function dismiss(){
+      if(!box.open)return;
+      box.close();box.remove();dlg=null;
+      if(previous?.isConnected)previous.focus({preventScroll:true});
+    }
+    function go(el){
+      if(!el?.isConnected)return;
+      dismiss();
+      el.focus({preventScroll:true});
+      el.scrollIntoView({block:'nearest',inline:'nearest',behavior:'instant'});
+    }
+    function render(){
+      list.replaceChildren();
+      const terms=input.value.toLowerCase().split(/\s+/).filter(Boolean);
+      const matches=items.filter(row=>terms.every(t=>row.text.toLowerCase().includes(t)));
+      info.textContent=matches.length?(zh?matches.length+' 个匹配项':matches.length+' matches'):(zh?'没有匹配项，试试更短的词。':'No match. Try a shorter term.');
+      for(const row of matches){
+        const b=child('button',row.text,list);
+        b.type='button';b.setAttribute('data-target','');
+        b.addEventListener('click',()=>go(row.el));
+      }
+    }
+    input.addEventListener('input',render);
+    box.addEventListener('keydown',event=>{
+      if(event.isComposing)return;
+      event.stopPropagation();
+      if(event.key==='Escape'){event.preventDefault();dismiss();return;}
+      if(event.key==='Enter'&&event.target===input){event.preventDefault();list.firstElementChild?.click();return;}
+      if(event.key==='ArrowDown'||event.key==='ArrowUp'){
+        event.preventDefault();
+        const down=event.key==='ArrowDown';
+        const next=event.target===input?(down?list.firstElementChild:list.lastElementChild):(down?event.target.nextElementSibling:event.target.previousElementSibling);
+        (next?.matches('button[data-target]')?next:input).focus();
+      }
+    },true);
+    box.addEventListener('cancel',event=>{event.preventDefault();dismiss();});
+    box.addEventListener('close',()=>{if(dlg===box){box.remove();dlg=null;}},{once:true});
+    document.body.append(box);render();box.showModal();input.focus();
+  }
+  window.addEventListener('keydown',e=>{
+    if(e.altKey && !e.ctrlKey && !e.metaKey && !e.shiftKey && !e.repeat && !e.isComposing && (e.code==='Slash'||e.key==='/')){
+      e.preventDefault();e.stopImmediatePropagation();open();
+    }
+  },true);
+})();</script>
 </body>
 </html>

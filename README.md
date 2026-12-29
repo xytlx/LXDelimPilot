@@ -1,5 +1,8 @@
 # LXDelimPilot
 
+**0.1.1**  In the offline page, press **Alt + /** to find a button or field. Enter moves focus without activating it. Esc returns to your work. Keyboard focus is easier to see and the page respects reduced motion.
+
+
 Check the columns in a batch of local CSV, TSV or TXT files before changing their separators. Compare comma, semicolon and tab for each file, spot risky values and save new copies.
 
 [**Download LXDelimPilot.html**](https://github.com/xytlx/LXDelimPilot/releases/latest/download/LXDelimPilot.html) · [All downloads](https://github.com/xytlx/LXDelimPilot/releases/latest) · [Chinese guide](README.zh-CN.md)
